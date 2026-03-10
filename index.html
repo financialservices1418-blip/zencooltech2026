@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HVAC Solutions | Zen Cool Tech | Call for Enquiry</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --zen-blue: #0056b3;
+        }
+        .bg-zen { background-color: var(--zen-blue); }
+        .text-zen { color: var(--zen-blue); }
+        
+        /* Pulse Animation for the Call Button */
+        .pulse-call {
+            animation: pulse-red 2s infinite;
+        }
+        @keyframes pulse-red {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-gray-800">
+
+    <a href="tel:+917676255300" class="pulse-call fixed bottom-6 right-6 z-[100] bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl lg:hidden">
+        <i class="fas fa-phone-alt text-2xl"></i>
+    </a>
+
+    <div class="bg-slate-900 text-white py-2 hidden lg:block">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between text-sm">
+            <div class="flex gap-6">
+                <span><i class="fas fa-envelope text-sky-400 mr-2"></i> zencooltech@gmail.com</span>
+                <span><i class="fas fa-map-marker-alt text-sky-400 mr-2"></i> Attibele-Hosur Service</span>
+            </div>
+            <span class="font-bold">Call for Immediate Support: +91 7676255300</span>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                 
+                <span class="ml-3 text-2xl font-black text-slate-900 tracking-tighter"><span class="text-sky-600">ZEN COOL TECH </span></span>
+            </div>
+            
+            <div class="flex items-center gap-4 lg:gap-8">
+                <a href="#services" class="hidden lg:block font-bold text-sm uppercase hover:text-sky-600">Services</a>
+                <a href="tel:++917676255300" class="bg-green-600 text-white px-5 py-2.5 rounded-full font-bold flex items-center shadow-lg hover:bg-green-700 transition">
+                    <i class="fas fa-phone-alt mr-2"></i> <span class="hidden sm:inline">CALL FOR ENQUIRY</span><span class="sm:hidden">CALL NOW</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-slate-900 py-20 lg:py-32 overflow-hidden text-center lg:text-left">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="text-white z-10">
+                <h1 class="text-4xl lg:text-6xl font-black mb-6 leading-tight uppercase">
+                    Your Trusted <br><span class="text-sky-400">HVAC Partner</span>
+                </h1>
+                <p class="text-lg text-slate-400 mb-10">We provide turnkey solutions for Centralized AC, Industrial Ventilation, and Precision Cooling across India.</p>
+                <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                    <a href="tel:+917676255300" class="bg-white text-slate-900 px-8 py-4 rounded-lg font-black text-lg flex items-center hover:bg-sky-400 hover:text-white transition">
+                        <i class="fas fa-headset mr-3 text-xl"></i> CALL US
+                    </a>
+                </div>
+            </div>
+            <div class="hidden lg:block">
+                <img src="file:///C:/Users/ADMIN/Downloads/049bc90d-a093-48ec-8e14-60ff71f18834%20(1).png" class="rounded-2xl shadow-2xl border-4 border-slate-800" alt="Industrial HVAC">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpROk2zziQuUZzMvg7CCOnns3gkGB1tCnQgA&s" class="rounded-2xl shadow-2xl border-4 border-slate-800" alt="Industrial HVAC">
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-black text-slate-900 mb-12 uppercase tracking-tight">Our Core Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 border rounded-2xl hover:border-sky-500 transition shadow-sm group">
+                    <i class="fas fa-snowflake text-4xl text-sky-600 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Centralized AC</h3>
+                    <p class="text-gray-500 text-sm mb-6">VRF/VRV & Chiller system design and installation.</p>
+                    <a href="tel:+917676255300" class="text-green-600 font-bold flex items-center justify-center">
+                        <i class="fas fa-phone mr-2"></i> ENQUIRE NOW
+                    </a>
+                </div>
+                <div class="p-8 border rounded-2xl hover:border-sky-500 transition shadow-sm group">
+                    <i class="fas fa-wind text-4xl text-sky-600 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Ventilation</h3>
+                    <p class="text-gray-500 text-sm mb-6">Industrial exhaust and air washer solutions.</p>
+                    <a href="tel:+917676255300" class="text-green-600 font-bold flex items-center justify-center">
+                        <i class="fas fa-phone mr-2"></i> ENQUIRE NOW
+                    </a>
+                </div>
+                <div class="p-8 border rounded-2xl hover:border-sky-500 transition shadow-sm group">
+                    <i class="fas fa-server text-4xl text-sky-600 mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 uppercase">Precision AC</h3>
+                    <p class="text-gray-500 text-sm mb-6">Environmental controls for Data Centers.</p>
+                    <a href="tel:+917676255300" class="text-green-600 font-bold flex items-center justify-center">
+                        <i class="fas fa-phone mr-2"></i> ENQUIRE NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-sky-600 text-white">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h2 class="text-3xl lg:text-4xl font-black mb-6 uppercase">Need a Fast Quote?</h2>
+            <p class="text-xl mb-10 text-sky-100">Our technical team is ready to discuss your project requirements over the phone.</p>
+            <div class="bg-white/10 p-8 rounded-3xl backdrop-blur-md border border-white/20 inline-block">
+                <p class="text-sm font-bold uppercase tracking-widest mb-2 text-sky-200">Call our project hotline</p>
+                <a href="tel:+917676255300" class="text-3xl lg:text-5xl font-black hover:text-slate-900 transition tracking-tighter">
+                   +917676255300
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-500 py-12 border-t border-slate-800 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-white font-black text-xl mb-2">ZEN COOL TECH</p>
+            <p class="text-sm mb-8 tracking-widest uppercase">Expert HVAC Contractors</p>
+            <p class="text-xs">© 2026 Zen Cool Tech India. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
